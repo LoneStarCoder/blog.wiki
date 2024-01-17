@@ -1,4 +1,5 @@
 # Contents
 [Code](https://github.com/LoneStarCoder/blog/wiki/Code)
-Recipes
+
+[Recipes](https://github.com/LoneStarCoder/blog/wiki/Recipes)
 
