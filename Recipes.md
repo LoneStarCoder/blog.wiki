@@ -1,15 +1,12 @@
 # Recipes Contents
 
-## Breakfast
-###  Einkorn Egg Patties
-
-## Drinks
-
+B = Breakfast
+D = Drinks
+S = Dinner (Supper)
 
 ***
-
-
-###  Einkorn Egg Patties
+## Breakfast
+### B - Einkorn Egg Patties
 1 tbsp olive oil
 1/4 tsp baking powder
 1 large egg
