@@ -1,4 +1,4 @@
 # Contents
-Code
+[Code](https://github.com/LoneStarCoder/blog/wiki/Code)
 Recipes
 
